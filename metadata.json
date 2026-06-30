@@ -1,0 +1,6 @@
+{
+  "name": "WorkFlow",
+  "description": "A minimalist, enterprise-grade productivity dashboard designed to prevent missed deadlines through streamlined schedule orchestration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
